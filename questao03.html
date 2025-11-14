@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão 03</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+        .container {
+            width: 400px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        /* Organiza o formulário em grid para alinhamento */
+        form {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 10px;
+            align-items: center;
+        }
+        label {
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box; /* Garante que o padding não estoure a largura */
+        }
+        button {
+            grid-column: 1 / -1; /* Botão ocupa as duas colunas */
+            padding: 10px;
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #27ae60;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Formulário de Cadastro</h2>
+        
+        <!-- 1. Crie um formulário de cadastro -->
+        <form>
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome">
+
+            <label for="dataNasc">Data de nascimento:</label>
+            <input type="date" id="dataNasc">
+
+            <label for="rua">Rua:</label>
+            <input type="text" id="rua">
+
+            <label for="numero">Número:</label>
+            <input type="number" id="numero">
+
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade">
+
+            <label for="uf">Estado (UF):</label>
+            <input type="text" id="uf">
+
+            <!-- 2 & 3. Botão para chamar cadastrarUsuario() -->
+            <!-- Usamos type="button" para evitar o recarregamento da página -->
+            <button type="button" id="cadastrar" onclick="cadastrarUsuario()">Cadastrar</button>
+        </form>
+
+        <!-- 4. Crie um <p id="resultado"> -->
+        <p id="resultado"></p>
+    </div>
+
+    <script src="questao03.js"></script>
+</body>
+</html>
